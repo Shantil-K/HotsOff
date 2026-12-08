@@ -1,8 +1,8 @@
 {
-  "id": "com.hotsoff.patcher",
+  "id": "io.github.shantil-k.hotsoff",
   "name": "HotsOff",
   "slug": "hotsoff",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "vendor": "hotsoff",
   "description": "Hotstar ad-block patcher (SSAI, pre-roll, mid-roll, pause & display ads)",
   "repo": "https://github.com/Shantil-K/HotsOff",

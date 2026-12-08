@@ -42,19 +42,24 @@ its network traffic. See [development/NOTES.md](development/NOTES.md).
 
 ## Installation
 
+> **Upgrading from 0.3.0 or older:** the app id changed from `com.hotsoff.patcher` to
+> `io.github.shantil-k.hotsoff`, so the new version installs as a separate app. Open the new
+> HotsOff once (it takes over the Autostart entry), then uninstall the old one.
+
 Install the `.ipk` using **[Device Manager for webOS](https://github.com/webosbrew/dev-manager-desktop)**.
 
 ## Usage
 
 1. Launch **HotsOff**
 2. Press **Start Service** (installs the patch and closes Hotstar if it was running)
-3. **Recommended:** enable **Autostart** – the patch is re-applied at every boot,
-   which matters because Hotstar updates replace the app folder
+3. **Recommended:** enable **Autostart** – the patch is re-applied at every boot. Autostart runs
+   only at boot: after a Hotstar update, reboot the TV or press **Start Service** again
 4. **Launch Hotstar**
 
 Notes:
 - A **"HotsOff loaded"** toast confirms the patch when Hotstar starts.
-- **Stop Service** removes the user script and the hosts entries again.
+- **Stop Service** removes the user script and the hosts entries again. With **Autostart** on, the
+  patch comes back at the next boot: turn Autostart off too to keep it removed.
 - Problems? Check the **Details** page log.
 
 ## Building
@@ -67,7 +72,7 @@ git clone --recurse-submodules https://github.com/Shantil-K/HotsOff
 cd HotsOff
 node tests/rules.test.js
 npm install -g @webos-tools/cli
-node core/build/build.js            # -> dist/com.hotsoff.patcher_<version>_all.ipk + manifest
+node core/build/build.js            # -> dist/io.github.shantil-k.hotsoff_<version>_all.ipk + manifest
 ```
 
 GitHub Actions builds the IPK on every push and pull request (download it from the
