@@ -1,0 +1,13 @@
+{
+  "id": "com.hotsoff.patcher",
+  "name": "HotsOff",
+  "slug": "hotsoff",
+  "version": "0.3.0",
+  "vendor": "hotsoff",
+  "description": "Hotstar ad-block patcher (SSAI, pre-roll, mid-roll, pause & display ads)",
+  "repo": "https://github.com/Shantil-K/HotsOff",
+  "iconColor": "#0c1a3a",
+  "hostsLabel": "telemetry",
+  "target": { "name": "Hotstar", "appIds": ["hotstar"] },
+  "help": "Scope: removes live (SSAI) and VOD ads, pause ads, display-ad widgets and the Upgrade nudges, and blocks third-party telemetry."
+}
