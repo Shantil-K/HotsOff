@@ -208,6 +208,7 @@ var HO = (function () {
 OffCore.run({
   name: 'HotsOff',
   version: SERVICE_VERSION,
+  debugBodies: /hotstar\.com\/api\/.*(watch|play)/i,
   pages: /(^|\.)hotstar\.com$/,
 
   telemetry: /rum-ingress-coralogix\.com|api\.coralogix\.com|googletagmanager\.com|google-analytics\.com|moatads\.com|firebaselogging\.googleapis\.com|firebaselogging-pa\.googleapis\.com|hspx\.hotstar\.com/i,
